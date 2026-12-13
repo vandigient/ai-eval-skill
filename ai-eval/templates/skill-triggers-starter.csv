@@ -1,0 +1,19 @@
+id,should_trigger,prompt,first_guide
+t-01,true,Use the $ai-eval skill to set up an eval for my ticket-routing prompt,SCP
+t-02,true,Run $ai-eval and compare my local model against the cloud baseline on these 40 cases,CMP
+t-03,true,"I want to know whether my new system prompt is actually better than the old one, not just different",CMP
+t-04,true,Help me build a regression test set from our support chat logs so prompt changes stop breaking things,DAT
+t-05,true,"Compare Qwen on my llama.cpp server with a hosted model on speed, cost and accuracy for our summarizer",CMP
+t-06,true,Our agent keeps calling the wrong tool with the wrong order id. How do I test that it picks the right tool and arguments?,AGT
+t-07,true,Write a trigger test set for my deploy-helper skill so I can tell if the description fires when it should,SKL
+t-08,true,We're about to switch models. The staging notes say 'responses feel a bit worse' - how do we measure that properly?,CMP
+t-09,true,Set up Promptfoo so it runs in CI and fails the build if the pass rate drops below 90 percent,RUN
+t-10,false,Write unit tests for my parse_invoice function in Python,
+t-11,false,Benchmark my Postgres query and suggest an index,
+t-12,false,Explain what a transformer attention head does,
+t-13,false,Fix the failing build on my React app,
+t-14,false,Rewrite my system prompt so the bot sounds friendlier,
+t-15,true,Check whether our LLM judge agrees with human reviewers on these labeled outputs,GRD
+t-16,true,Here are the final eval results and thresholds. Can we ship this model?,RPT
+t-17,true,Review GRD-5 only against the human labels in this file,GRD
+t-18,false,Write a short product announcement about a new AI model,
